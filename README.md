@@ -1,2 +1,1 @@
-# epes
-Employee Performance Evaluation System
+# EPES  - Employee Performance Evaluation System
